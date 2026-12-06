@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="Hi, I'm Patthamon — Year-3 AI undergraduate · Harbin Engineering University 🇨🇳" />
-<img src="assets/typing-icons.svg" width="100%" alt="Typing toolkit: Python, C++, JavaScript, HTML5, Jupyter" />
+<img src="assets/typing-icons.svg" width="100%" alt="Typing toolkit: C++, HTML5, Python, TeX, Jupyter" />
 
 </div>
 
