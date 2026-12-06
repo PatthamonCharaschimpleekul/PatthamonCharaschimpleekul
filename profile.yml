@@ -1,0 +1,59 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Profile data — edit THIS file only.
+#  A GitHub Action redraws the banner / toolkit / IP images from it every day
+#  (and right after you push a change), and keeps the README text in sync.
+#
+#  Placeholders you can use inside taglines:
+#    {year}        current year of study, counted from study_start (e.g. 3)
+#    {year_ord}    the same as an ordinal (e.g. 3rd)
+#    {ip_short}    e.g. "two patents pending" — counted from the ip list below
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: Patthamon Charaschimpleekul
+study_start: 2024-09          # first month of year 1; the year rolls over every September
+
+banner:
+  taglines:                   # cycle one after another, typewriter style
+    - "Year-{year} AI undergraduate · Harbin Engineering University 🇨🇳"
+    - "Building AI for healthcare & digital twins 🩺"
+    - "LLM apps · RAG · GNNs · {ip_short} ✨"
+
+# Keycaps under the banner.
+#   source: github  → your top languages, read from your public repos every day
+#   source: list    → exactly the items in `items`
+typing:
+  source: github
+  count: 5
+  exclude: [Shell, PowerShell, Batchfile, Makefile, Dockerfile, CSS]
+  items: [Python, C++, JavaScript, HTML5, Jupyter]    # used when source: list (or if GitHub can't be read)
+
+# Scrolling tool parade further down the README. Any length works.
+marquee: [Python, C, C++, JavaScript, TypeScript, SQL, React, FastAPI, Streamlit, Pandas, scikit-learn, Tauri]
+
+# Intellectual property cards. When something is granted, change `status` to
+# granted and add the granted date / number — the header, the counts in the
+# banner and the README line all update by themselves.
+#   kind:   petty_patent | patent | copyright | trademark
+#   status: pending | granted
+ip:
+  - kind: petty_patent
+    title: Petty Patent · PCM
+    desc: AI cold-chain logistics box
+    alt: petty patent for PCM cold-chain logistics
+    filed: 2026-03-23
+    status: pending
+
+  - kind: petty_patent
+    title: Petty Patent · PALF
+    desc: Pineapple-leaf-fibre air filter
+    alt: petty patent for PALF air filtration
+    filed: 2026-05-21
+    status: pending
+
+  - kind: copyright
+    title: "📜 Copyright · PALF work"
+    alt: PALF work copyright
+    granted: 2026-09-07
+    number: ว1.001340
+    request_no: "480525"
+    status: granted

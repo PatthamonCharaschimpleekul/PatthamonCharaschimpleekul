@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Hi, I'm Patthamon — AI undergraduate building AI for healthcare" />
+<img src="assets/banner.svg" width="100%" alt="Hi, I'm Patthamon — Year-3 AI undergraduate · Harbin Engineering University 🇨🇳" />
 <img src="assets/typing-icons.svg" width="100%" alt="Typing toolkit: Python, C++, JavaScript, HTML5, Jupyter" />
 
 </div>
@@ -32,7 +32,7 @@
 
 - 💼 Currently **Data & AI Intern at SCG Chemicals (SCGC)** — working on the **Video Knowledge Base** & shipping AI-agent features for *AILY Cowork*, an enterprise agent app extending the open-source **OpenWorker**
 - 🔬 Research: **physics-informed inversion of ocean-wave dissipation** (PINNs · leak tests for synthetic twins · Hurricane Ian buoys)
-- 👑 Intellectual property: 2 petty patents pending & 1 registered copyright — details in **Intellectual property** below
+- 👑 Intellectual property: <!--ip-summary-->2 petty patents pending & 1 copyright registered<!--/ip-summary--> — details in **Intellectual property** below
 - 🗣 ไทย (native) · English (IELTS 5.0) · 中文 (HSK 4) — a Thai AI student living in Harbin 🇨🇳
 - 💬 Ask me about RAG evaluation loops, GNNs, or juggling a double degree across two countries
 
