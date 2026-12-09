@@ -58,7 +58,7 @@
 
 ## 💼 Experience
 
-**SCG Chemicals (SCGC)** · *Data & AI Intern* — 6 Jul 2026 – 28 Oct 2026
+**SCG Chemicals (SCGC)** · *Data & AI Intern* — 6 Jul 2026 – 28 Aug 2026
 Projects: **Video Knowledge Base** · **AILY Cowork** — enterprise AI-agent desktop app, extended from the open-source **OpenWorker**
 
 - Shipped **8 production AI-agent features** across a full stack: Python backend · React/TypeScript frontend · Rust/Tauri desktop shell
