@@ -7,7 +7,7 @@
     <text x="46" y="80" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="700" fill="#3D4A5C">Petty Patent · PCM</text>
     <text x="46" y="98" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="400" fill="#5B6B7F">AI cold-chain logistics box</text>
     <text x="46" y="114" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="400" fill="#5B6B7F">filed 23 Mar 2026</text>
-    <text x="46" y="132" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="600" fill="#DF4583">⏳ pending review · day 263</text>
+    <text x="46" y="132" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="600" fill="#DF4583">⏳ pending review · day 264</text>
     <g transform="translate(224,96)" stroke="#E58AA8" stroke-width="2" fill="none">
       <path d="M-10 -14 h20 l-10 12 z"/><path d="M-10 14 h20 l-10 -12 z"/><line x1="-10" y1="-14" x2="10" y2="-14"/><line x1="-10" y1="14" x2="10" y2="14"/>
       <path d="M-6 10 h12 l-6 -7 z" fill="#F285B0" stroke="none"><animate attributeName="d" values="M-6 10 h12 l-6 -7 z;M-2 10 h4 l-2 -2 z;M-6 10 h12 l-6 -7 z" dur="3s" repeatCount="indefinite"/></path>
@@ -18,7 +18,7 @@
     <text x="306" y="80" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" font-weight="700" fill="#3D4A5C">Petty Patent · PALF</text>
     <text x="306" y="98" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="400" fill="#5B6B7F">Pineapple-leaf-fibre air filter</text>
     <text x="306" y="114" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="400" fill="#5B6B7F">filed 21 May 2026</text>
-    <text x="306" y="132" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="600" fill="#DF4583">⏳ pending review · day 204</text>
+    <text x="306" y="132" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11" font-weight="600" fill="#DF4583">⏳ pending review · day 205</text>
     <g transform="translate(484,96)" stroke="#E58AA8" stroke-width="2" fill="none">
       <path d="M-10 -14 h20 l-10 12 z"/><path d="M-10 14 h20 l-10 -12 z"/><line x1="-10" y1="-14" x2="10" y2="-14"/><line x1="-10" y1="14" x2="10" y2="14"/>
       <path d="M-6 10 h12 l-6 -7 z" fill="#F285B0" stroke="none"><animate attributeName="d" values="M-2 10 h4 l-2 -2 z;M-6 10 h12 l-6 -7 z;M-2 10 h4 l-2 -2 z" dur="3s" repeatCount="indefinite"/></path>
