@@ -30,7 +30,7 @@
 </tr>
 </table>
 
-- 💼 Currently **Data & AI Intern at SCG Chemicals (SCGC)** — working on the **Video Knowledge Base** & shipping AI-agent features for *AILY Cowork*, an enterprise agent app extending the open-source **OpenWorker**
+- 🏥 Open source: **Contributor to [PyHealth](https://github.com/sunlabuiuc/PyHealth)** (UIUC Sun Lab): implemented **II-KEA** (EMNLP 2025), an agentic causal-discovery model for next-visit diagnosis prediction, merged in [#1873](https://github.com/sunlabuiuc/PyHealth/pull/1873)
 - 🔬 Research: **physics-informed inversion of ocean-wave dissipation** (PINNs · leak tests for synthetic twins · Hurricane Ian buoys)
 - 👑 Intellectual property: <!--ip-summary-->2 petty patents pending & 1 copyright registered<!--/ip-summary--> — details in **Intellectual property** below
 - 🗣 ไทย (native) · English (IELTS 5.0) · 中文 (HSK 4) — a Thai AI student living in Harbin 🇨🇳
@@ -57,6 +57,12 @@
 </div>
 
 ## 💼 Experience
+
+**PyHealth (sunlabuiuc, UIUC)** · *Open-source contributor* — Dec 2026
+Merged: [**II-KEA** (EMNLP 2025), PR #1873](https://github.com/sunlabuiuc/PyHealth/pull/1873) · bounty BTY-47
+
+- Re-implemented **II-KEA**: transition-matrix candidates and three LLM agents (knowledge synthesis, causal discovery, decision making) for next-visit ICD-9 prediction on MIMIC-III/IV
+- Shipped **40 tests**, API docs and an end-to-end example with an offline fake-LLM mode and a local-only LLM guard for credentialed MIMIC data
 
 **SCG Chemicals (SCGC)** · *Data & AI Intern* — 6 Jul 2026 – 28 Aug 2026
 Projects: **Video Knowledge Base** · **AILY Cowork** — enterprise AI-agent desktop app, extended from the open-source **OpenWorker**
