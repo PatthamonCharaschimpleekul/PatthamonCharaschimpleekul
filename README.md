@@ -62,12 +62,12 @@
 Merged: [**II-KEA** (EMNLP 2025), PR #1873](https://github.com/sunlabuiuc/PyHealth/pull/1873) · bounty BTY-47
 
 - Re-implemented **II-KEA**: transition-matrix candidates and three LLM agents (knowledge synthesis, causal discovery, decision making) for next-visit ICD-9 prediction on MIMIC-III/IV
-- Shipped **40 tests**, API docs and an end-to-end example with an offline fake-LLM mode and a local-only LLM guard for credentialed MIMIC data
+- Shipped **unit tests**, API docs and an end-to-end example with an offline fake-LLM mode and a local-only LLM guard for credentialed MIMIC data
 
 **SCG Chemicals (SCGC)** · *Data & AI Intern* — 6 Jul 2026 – 28 Aug 2026
 Projects: **Video Knowledge Base** · **AILY Cowork** — enterprise AI-agent desktop app, extended from the open-source **OpenWorker**
 
-- Shipped **8 production AI-agent features** across a full stack: Python backend · React/TypeScript frontend · Rust/Tauri desktop shell
+- Shipped **production AI-agent features** across a full stack: Python backend · React/TypeScript frontend · Rust/Tauri desktop shell
 - Built an **LLM-powered Knowledge Graph** (entity/relation extraction → force-directed ECharts) plus a browser knowledge-upload flow grounding the agent in user files
 - Designed **Debate Mode** — parallel opposing LLM calls synthesized by an **LLM-as-a-judge**, with keyword scoring + Pydantic filtering for cited, grounded answers
 - Engineered **Multi-agent RAG** (LangGraph) with parallel retrieval over text, image OCR & video transcripts (ffmpeg), served as **SSE streaming** on async FastAPI
